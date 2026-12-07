@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: release.sh
         # We need java, pandoc, and more, which is not provided directly by the image
-        uses: dante-ev/latex-action@bdb86d79cf3f01dda7607ff21360695c607a516b # edge
+        uses: dante-ev/latex-action@5ac3812b6f2b919dde048c78006360012a729e7f # edge
         with:
           entrypoint: ./release.sh
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
